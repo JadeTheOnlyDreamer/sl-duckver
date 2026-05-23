@@ -1,0 +1,2 @@
+# sl-duckver
+sl entenjagt
